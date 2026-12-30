@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohan Raj K | Cyber security student</title>
+<meta name="description" content="Mohan Raj K is a cyber security student at KPRIET, Coimbatore, learning C and Python. See his solar energy management project and get in touch.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06110c;--panel:#0c1d15;--line:#214a36;--text:#d9eee2;--dim:#9dbbaa;--green:#56e38a;--sun:#f4c453}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{background:var(--bg);color:var(--text);font:1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--green);overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:"Chakra Petch",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,8vw,4rem);margin-bottom:1rem}
+h2{font-size:1.7rem;margin-bottom:1rem}
+h3{color:var(--green);margin:1.25rem 0 .25rem}
+.wrap{max-width:46rem;margin:auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);z-index:3;padding:.5rem}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;padding-block:.75rem}
+nav a{text-decoration:none;font-family:"IBM Plex Mono",monospace;font-size:.9rem}
+section{padding-block:3rem;border-bottom:1px solid var(--line)}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem;font-family:"IBM Plex Mono",monospace;margin-bottom:2rem;min-height:9.5rem}
+.term p{white-space:pre-wrap}
+.cmd{color:var(--green)}
+button{font:inherit;font-size:.85rem;background:none;color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:.2rem .7rem;margin-top:.5rem;cursor:pointer}
+.btn{display:inline-block;margin:1.25rem .75rem 0 0;padding:.65rem 1.1rem;border:1px solid var(--green);border-radius:4px;text-decoration:none;font-weight:600}
+.btn.main{background:var(--green);color:var(--bg)}
+.badge{width:4.5rem;height:4.5rem;border:2px solid var(--green);border-radius:50%;display:grid;place-items:center;font:700 1.5rem "Chakra Petch",sans-serif;color:var(--green);margin-bottom:1rem}
+ul{padding-left:1.2rem}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:1.25rem 0;font-family:"IBM Plex Mono",monospace;font-size:.9rem}
+.flow span{border:1px solid var(--green);padding:.4rem .7rem;border-radius:4px}
+.flow span:first-child{border-color:var(--sun);color:var(--sun)}
+.flow b{color:var(--dim)}
+footer{padding-block:2rem;color:var(--dim);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#rain{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.2;pointer-events:none}
+#intro{position:fixed;inset:0;z-index:10;background:#020a06;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:1.5rem;font-family:"IBM Plex Mono",monospace;color:var(--green);text-align:center}
+#intro svg{width:7rem;fill:none;stroke:var(--green);stroke-width:4;filter:drop-shadow(0 0 8px var(--green))}
+#intro svg *{stroke-dasharray:400;animation:draw 1.4s ease both}
+.bar{width:min(18rem,80vw);height:6px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:var(--green);animation:load 2.8s linear both}
+#log{min-height:1.7em}
+.sym{position:fixed;z-index:-1;color:var(--green);opacity:.3;font:1.8rem monospace;animation:float 7s ease-in-out infinite alternate;pointer-events:none}
+h1{animation:glitch 4s steps(1) infinite}
+.term{box-shadow:0 0 18px #56e38a33;animation:glow 3s ease-in-out infinite alternate}
+.flow span{animation:pulse 2.4s infinite}
+.flow span:nth-of-type(2){animation-delay:.6s}.flow span:nth-of-type(3){animation-delay:1.2s}.flow span:nth-of-type(4){animation-delay:1.8s}
+.badge{animation:glow 2s ease-in-out infinite alternate}
+#fx{position:fixed;right:.75rem;bottom:.75rem;z-index:3;background:var(--bg)}
+@keyframes draw{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+@keyframes load{from{width:0}to{width:100%}}
+@keyframes float{to{transform:translateY(-40px) rotate(12deg)}}
+@keyframes glitch{0%,92%,100%{text-shadow:none}93%{text-shadow:3px 0 #ff4d6d,-3px 0 #3df}96%{text-shadow:-3px 0 #ff4d6d,3px 0 #3df}}
+@keyframes glow{to{box-shadow:0 0 28px #56e38a77}}
+@keyframes pulse{20%{background:#56e38a40}40%{background:transparent}}
+.still *{animation:none!important}.still #rain,.still .sym{display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}#rain,#fx{display:none}}
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<span class="sym" style="top:18%;left:4%" aria-hidden="true">&gt;_</span>
+<span class="sym" style="top:35%;right:6%;animation-delay:-2s" aria-hidden="true">&#9760;</span>
+<span class="sym" style="top:62%;left:7%;animation-delay:-4s" aria-hidden="true">{ }</span>
+<span class="sym" style="top:80%;right:9%;animation-delay:-1s" aria-hidden="true">#!</span>
+<span class="sym" style="top:50%;right:18%;animation-delay:-5s" aria-hidden="true">0x1F</span>
+<button id="fx" type="button">Pause effects</button>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main">
+<a href="#home">~/home</a><a href="#about">about</a><a href="#skills">skills</a><a href="#project">project</a><a href="#certificates">certificates</a><a href="#contact">contact</a>
+</nav></header>
+
+<main id="main">
+<section id="home"><div class="wrap">
+  <div class="term">
+    <p id="typed"><span class="cmd">$ whoami</span>
+Mohan Raj K
+<span class="cmd">$ cat focus.txt</span>
+Cyber security, C, Python</p>
+    <button id="skip" type="button" hidden>Skip intro</button>
+  </div>
+  <h1>Learning to secure systems, building as I go</h1>
+  <p>I’m a cyber security student in Coimbatore. I write beginner-level C and Python, and I coded a solar energy management system that I took to a hackathon.</p>
+  <a class="btn main" href="#project">See my project</a>
+  <a class="btn" href="#contact">Contact me</a>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <!-- To use a photo, replace this div with: <img src="photo.jpg" alt="Portrait of Mohan Raj K" width="160"> -->
+  <div class="badge" aria-hidden="true">MR</div>
+  <h2>About me</h2>
+  <p>I’m studying cyber security at KPRIET, Coimbatore (2026–2030). I’m at the start of the journey, and this site records what I learn and build.</p>
+  <p>I’m interested in internships, hackathon and CTF teams, and small freelance work that fits my current level.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <ul>
+    <li>C programming (beginner)</li>
+    <li>Python (beginner)</li>
+  </ul>
+</div></section>
+
+<section id="project"><div class="wrap">
+  <h2>Smart Solar Energy Management System</h2>
+  <p>A system that turns light into electrical energy and manages how that energy is stored and used.</p>
+  <div class="flow" role="img" aria-label="Energy flow: sunlight to solar panel to battery to loads">
+    <span>Sunlight</span><b>&gt;</b><span>Solar panel</span><b>&gt;</b><span>Battery</span><b>&gt;</b><span>Loads</span>
+  </div>
+  <h3>What it does</h3>
+  <ul>
+    <li>Tracks the sun</li>
+    <li>Charges a battery</li>
+    <li>Monitors voltage and shows readings on a screen</li>
+    <li>Switches loads on and off</li>
+  </ul>
+  <h3>My role</h3>
+  <p>I wrote the code, in C.</p>
+  <!-- ADD when ready: board and parts used, team or solo, one challenge you solved, project photo -->
+  <h3>Where it went</h3>
+  <p>I participated in the Fusion hackathon with this project.</p>
+</div></section>
+
+<section id="certificates"><div class="wrap">
+  <h2>Certificates</h2>
+  <!-- ADD the exact title, issuer and year to each line -->
+  <ul>
+    <li>MATLAB</li>
+    <li>Yuva AI</li>
+    <li>AI skills workshop</li>
+    <li>AWS</li>
+  </ul>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Have an internship, a team spot or a small project in mind? Email me.</p>
+  <a class="btn main" href="mailto:mohanrajk1948@gmail.com">Email mohanrajk1948@gmail.com</a>
+  <a class="btn" href="https://www.linkedin.com/in/mohan-raj-83a3b5439">LinkedIn</a>
+  <a class="btn" href="https://github.com/mohankaruppusamy7-commits">GitHub</a>
+</div></section>
+</main>
+<footer><div class="wrap">Mohan Raj K, Coimbatore</div></footer>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+  var c = document.getElementById('rain'), x = c.getContext('2d'), drops = [], paused = false, w = 0;
+  function size(){ if (innerWidth === w) return; w = c.width = innerWidth; c.height = screen.height; drops = Array(Math.ceil(w/18)).fill(0).map(function(){return Math.random()*40}); }
+  size(); addEventListener('resize', size);
+  setInterval(function(){
+    if (paused || document.hidden) return;
+    x.fillStyle = 'rgba(6,17,12,.12)'; x.fillRect(0,0,c.width,c.height);
+    x.fillStyle = '#56e38a'; x.font = '15px monospace';
+    drops.forEach(function(y,i){
+      x.fillText('01<>#$%&{}'[Math.random()*10|0], i*18, y*18);
+      drops[i] = y*18 > c.height && Math.random() > .97 ? 0 : y+1;
+    });
+  }, 70);
+  var fx = document.getElementById('fx');
+  fx.onclick = function(){ paused = document.body.classList.toggle('still'); fx.textContent = paused ? 'Play effects' : 'Pause effects'; };
+
+  if (location.hash) return;
+  var o = document.createElement('div');
+  o.id = 'intro';
+  o.innerHTML = '<svg viewBox="0 0 100 110" aria-hidden="true"><path d="M50 5 92 20V55C92 80 72 97 50 105 28 97 8 80 8 55V20Z"/><rect x="32" y="50" width="36" height="28" rx="3"/><path d="M39 50V40a11 11 0 0 1 22 0v10"/></svg><p id="log" role="status">&gt; booting secure shell...</p><div class="bar"><i></i></div><button type="button">Skip intro</button>';
+  document.body.appendChild(o);
+  var log = o.querySelector('#log'), done = false;
+  var t = ['&gt; scanning ports...', '&gt; encrypting connection...', '&gt; ACCESS GRANTED'].map(function(m,i){
+    return setTimeout(function(){ log.innerHTML = m; }, 700*(i+1));
+  });
+  function close(){
+    if (done) return; done = true; t.forEach(clearTimeout); o.remove();
+    removeEventListener('keydown', close);
+    document.dispatchEvent(new Event('introdone'));
+  }
+  o.querySelector('button').onclick = close;
+  o.querySelector('button').focus();
+  addEventListener('keydown', close);
+  setTimeout(close, 3000);
+})();
+</script>
+<script>
+(function(){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || location.hash) return;
+  var box = document.getElementById('typed'), skip = document.getElementById('skip');
+  var parts = Array.from(box.childNodes).map(function(n){
+    var t = n.nodeType === 3 ? n : n.firstChild;
+    return {node: t, text: t.textContent};
+  });
+  parts.forEach(function(p){ p.node.textContent = ''; });
+  skip.hidden = false;
+  var i = 0, j = 0, timer;
+  document.addEventListener('introdone', function(){ if (skip.hidden) return; timer = setInterval(function(){
+    var p = parts[i];
+    p.node.textContent = p.text.slice(0, ++j);
+    if (j >= p.text.length) { i++; j = 0; if (i === parts.length) done(); }
+  }, 35); });
+  function done(){
+    clearInterval(timer);
+    parts.forEach(function(p){ p.node.textContent = p.text; });
+    skip.hidden = true;
+  }
+  skip.addEventListener('click', done);
+})();
+</script>
+</body>
+</html>
